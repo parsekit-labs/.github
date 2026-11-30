@@ -12,5 +12,6 @@ Low-noise, pay-only-for-valid-results **REST APIs, Web Scrapers, and MCP-ready T
 | Apify API / Actor | Client Examples Repo | Pricing |
 | :--- | :--- | :--- |
 | [Google Play Reviews API & Filter Scraper](https://apify.com/parsekit/google-play-reviews-filter-scraper) | [google-play-reviews-api-examples](https://github.com/parsekit-labs/google-play-reviews-api-examples) | **$0.08 / 1,000** matched reviews ($0 start fee) |
+| [Sitemap & JS Broken Link Checker API](https://apify.com/parsekit/sitemap-js-broken-link-checker) | [broken-link-checker-api-examples](https://github.com/parsekit-labs/broken-link-checker-api-examples) | **$0.50 / 1,000** audited pages ($0 start fee) |
 
 > Visit **[apify.com/parsekit](https://apify.com/parsekit)** to try any API for free.
